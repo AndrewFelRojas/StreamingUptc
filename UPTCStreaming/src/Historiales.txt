@@ -1,0 +1,2 @@
+usuario,titulo,genero,duracion
+Andres Rojas,Parasite,Thriller,132

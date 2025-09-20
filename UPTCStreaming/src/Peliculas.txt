@@ -1,0 +1,11 @@
+id,titulo,genero,duracion
+1,Inception,Sci-Fi,148
+2,Avatar,Acción,162
+3,El Padrino,Drama,175
+4,Interstellar,Sci-Fi,169
+5,Parasite,Thriller,132
+6,La La Land,Musical,128
+7,Gladiador,Acción,155
+8,Coco,Animación,105
+9,Matrix,Sci-Fi,136
+10,Amélie,Romance,122
